@@ -1,0 +1,16 @@
+{
+  "name": "wow-gold-bot",
+  "version": "1.0.0",
+  "description": "WoW gold calculator bot for Fluxer",
+  "type": "module",
+  "main": "src/bot.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/bot.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@fluxerjs/core": "^3.4.0",
+    "dotenv": "^16.4.5"
+  }
+}
